@@ -1,0 +1,7 @@
+{
+  "name": "NoiseNest - Pro Sound Lab",
+  "description": "A powerful procedural sound effect generator that allows users to create, preview, download, and manage a personal library of custom audio clips without AI dependencies.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
